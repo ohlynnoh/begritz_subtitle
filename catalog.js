@@ -146,5 +146,74 @@ window.VIDEO_CATALOG = [
     "cueCount": 1306,
     "firstCue": 54,
     "cover": "covers/voice-a43c3bb0.jpg"
+  },
+  {
+    "id": "video-788924a8-2a13-4b08-adc2-2ee97ca820c9",
+    "title": "BEGRITZ LIVE EP.13 鬼怪來突襲啦！",
+    "youtube": "s_Bm334oTps",
+    "date": "2026-11-11",
+    "type": "live",
+    "cover": "https://i.ytimg.com/vi/s_Bm334oTps/hqdefault.jpg",
+    "members": [
+      "BEGRITZ"
+    ],
+    "cueCount": 2549,
+    "firstCue": 1044.85
+  },
+  {
+    "id": "video-dd7bf73d-8fec-4d98-bef6-3c2f917b6023",
+    "title": "BEGRITZ LIVE EP.14 真的好好笑",
+    "youtube": "QP9Qn0pYjLs",
+    "date": "2026-11-18",
+    "type": "live",
+    "cover": "https://i.ytimg.com/vi/QP9Qn0pYjLs/hqdefault.jpg",
+    "members": [
+      "DOHA",
+      "LUBIN",
+      "TAEBUM"
+    ],
+    "cueCount": 2300,
+    "firstCue": 1125.23
+  },
+  {
+    "id": "video-ba48219b-69a3-4737-8134-5d3629bca320",
+    "title": "BEGRITZ LIVE EP.15 要嘛前進5步，要嘛 X도！",
+    "youtube": "v2aW2dCPbVg",
+    "date": "2026-11-27",
+    "type": "live",
+    "cover": "https://i.ytimg.com/vi/v2aW2dCPbVg/hqdefault.jpg",
+    "members": [
+      "BEGRITZ"
+    ],
+    "cueCount": 2545,
+    "firstCue": 1296.857
+  },
+  {
+    "id": "video-34b390f4-0383-42a6-bb97-843d9f7b8b82",
+    "title": "BEGRITZ LIVE EP.16 寧靜中的閣樓",
+    "youtube": "5a_6u77oqms",
+    "date": "2026-12-02",
+    "type": "live",
+    "cover": "https://i.ytimg.com/vi/5a_6u77oqms/hqdefault.jpg",
+    "members": [
+      "CHAN",
+      "SINI",
+      "TAEBUM"
+    ],
+    "cueCount": 1316,
+    "firstCue": 1209.366
+  },
+  {
+    "id": "video-5aba48cc-e563-4d10-9085-c9a760097244",
+    "title": "BEGRITZ LIVE EP.17 SINI當勞開幕",
+    "youtube": "nV-KuhB0fCQ",
+    "date": "2026-12-09",
+    "type": "live",
+    "cover": "https://i.ytimg.com/vi/nV-KuhB0fCQ/hqdefault.jpg",
+    "members": [
+      "BEGRITZ"
+    ],
+    "cueCount": 1233,
+    "firstCue": 332.99
   }
 ];
